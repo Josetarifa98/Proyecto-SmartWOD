@@ -1,0 +1,1702 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>neo</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20261214004007XR3Q7V</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20261214004007WRYAJQ</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.6</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Producto Final - Diseña tu propio entrenamiento</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>Diseña tu propio entrenamiento: del ejercicio al WOD</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>José Antonio Tarifa Jiménez</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Recurso educativo digital elaborado para el proyecto «Diseña tu propio entrenamiento: del ejercicio al WOD», dirigido al alumnado de 3.º de ESO en Educación Física.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>neo</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.6</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1797206667566</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_passScore</key>
+    <value>5</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_passScoreEveryActivity</key>
+    <value>false</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>c0d462b2-316e-484b-aaf3-2b9cd7590cfd</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>1. Inicio: Presentación del proyecto</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1. Inicio: Presentación del proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1. Inicio: Presentación del proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>1. Inicio: Presentación del proyecto</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>c0d462b2-316e-484b-aaf3-2b9cd7590cfd</odePageId>
+      <odeBlockId>block-mxmf83lf-stmn58ikw</odeBlockId>
+      <blockName>1. Inicio: Presentación del proyecto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>c0d462b2-316e-484b-aaf3-2b9cd7590cfd</odePageId>
+          <odeBlockId>block-mxmf83lf-stmn58ikw</odeBlockId>
+          <odeIdeviceId>idevice-1797201255215-lcsukxtmm</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En este proyecto aprenderás a diseñar tus propios entrenamientos utilizando diferentes ejercicios y formatos de trabajo. Trabajarás en equipo para crear un WOD, aprender a utilizar SmartWOD y poner en práctica vuestro propio entrenamiento.</p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797201255215-lcsukxtmm","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En este proyecto aprenderás a diseñar tus propios entrenamientos utilizando diferentes ejercicios y formatos de trabajo. Trabajarás en equipo para crear un WOD, aprender a utilizar SmartWOD y poner en práctica vuestro propio entrenamiento.</p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>c0d462b2-316e-484b-aaf3-2b9cd7590cfd</odePageId>
+      <odeBlockId>block-mxmfldhj-3ii4ac75y</odeBlockId>
+      <blockName>Presentación del Proyecto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>c0d462b2-316e-484b-aaf3-2b9cd7590cfd</odePageId>
+          <odeBlockId>block-mxmfldhj-3ii4ac75y</odeBlockId>
+          <odeIdeviceId>idevice-1797201874566-517iq1vva</odeIdeviceId>
+          <odeIdeviceTypeName>external-website</odeIdeviceTypeName>
+          <htmlView><![CDATA[      <div id="iframeWebsiteIdevice">       <iframe src="https://docs.google.com/document/d/1Yvwrh3LhOhFnsfZQtSQCaQQi0M4uLP-6IzrFMjT82yc/edit?usp=sharing" size="4" width="600" height="800" style="width:100%;">      </iframe>      <div class="iframe-error-message" style="display:none;">No se puede mostrar un iframe en HTTP en una web HTTPS.</div>       </div>      ]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxmfhybs-4ieg2n5lc</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>2. ¿Qué vamos a aprender?</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>2. ¿Qué vamos a aprender?</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>2. ¿Qué vamos a aprender?</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxmfhybs-4ieg2n5lc</odePageId>
+      <odeBlockId>block-mxmfm6x8-plsblkqwe</odeBlockId>
+      <blockName>2. ¿Qué vamos a aprender?</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxmfhybs-4ieg2n5lc</odePageId>
+          <odeBlockId>block-mxmfm6x8-plsblkqwe</odeBlockId>
+          <odeIdeviceId>idevice-1797201912715-p823lpga2</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Conoceremos las principales capacidades físicas, los beneficios del entrenamiento de fuerza y diferentes formatos de entrenamiento funcional, como AMRAP, EMOM, FOR TIME y TABATA. Aprenderás a organizar ejercicios, repeticiones, tiempos y descansos para crear entrenamientos adaptados a diferentes objetivos.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797201912715-p823lpga2","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Conoceremos las principales capacidades físicas, los beneficios del entrenamiento de fuerza y diferentes formatos de entrenamiento funcional, como AMRAP, EMOM, FOR TIME y TABATA. Aprenderás a organizar ejercicios, repeticiones, tiempos y descansos para crear entrenamientos adaptados a diferentes objetivos.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mxmfhybs-4ieg2n5lc</odePageId>
+      <odeBlockId>block-mxmfueus-ome4an0un</odeBlockId>
+      <blockName>Archivos adjuntos</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxmfhybs-4ieg2n5lc</odePageId>
+          <odeBlockId>block-mxmfueus-ome4an0un</odeBlockId>
+          <odeIdeviceId>idevice-1797202296242-fhfmxnqhw</odeIdeviceId>
+          <odeIdeviceTypeName>file-attachment</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- File attachment iDevice template start -->
+<div class="exe-file-attachment-template">
+  <!-- iDevice content start -->
+  <div class="fileAttachment-IDevice"><ul class="fileAttachment-list"><li class="fileAttachment-item fileAttachment-item--pdf"><a class="fileAttachment-link" href="{{context_path}}/content/resources/1. Apuntes Fuerza 3º ESO.pdf" download="1. Apuntes Fuerza 3º ESO.pdf">
+                <span class="fileAttachment-icon fileAttachment-icon--pdf" aria-hidden="true"><svg class="fileAttachment-glyph" viewBox="0 0 40 48" width="40" height="48" focusable="false" aria-hidden="true"><path class="fileAttachment-glyph-page" d="M4 2h22l10 10v34a0 0 0 0 1 0 0H4a0 0 0 0 1 0 0V2z"/><path class="fileAttachment-glyph-fold" d="M26 2l10 10H26z"/><text class="fileAttachment-glyph-label" x="20" y="34" text-anchor="middle">PDF</text></svg></span>
+                <span class="fileAttachment-text">
+                    <span class="exe-sr-only">Descargar </span><span class="fileAttachment-title">1. Apuntes Fuerza 3º ESO.pdf</span>
+                    <span class="fileAttachment-meta">1.3 MB</span>
+                </span>
+            </a></li></ul></div>
+  <!-- iDevice content end -->
+</div>
+<!-- File attachment iDevice template end -->
+]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797202296242-fhfmxnqhw","intro":"","showDescriptions":true,"attachments":[{"url":"{{context_path}}/content/resources/1. Apuntes Fuerza 3º ESO.pdf","filename":"1. Apuntes Fuerza 3º ESO.pdf","mimeType":"application/pdf","size":1393141,"title":"","description":""}]}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxmfopck-fsuwwqgec</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>3. Seguridad y ciudadanía digital</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>3. Seguridad y ciudadanía digital</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>3. Seguridad y ciudadanía digital</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxmfopck-fsuwwqgec</odePageId>
+      <odeBlockId>block-mxmfow1e-eev8hz37i</odeBlockId>
+      <blockName>3. Seguridad y ciudadanía digital</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxmfopck-fsuwwqgec</odePageId>
+          <odeBlockId>block-mxmfow1e-eev8hz37i</odeBlockId>
+          <odeIdeviceId>idevice-1797202038576-8fwpbc5bh</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Durante el proyecto utilizaremos diferentes herramientas digitales. Es importante aprender a proteger nuestros datos personales, respetar la privacidad de los demás, utilizar contraseñas seguras y compartir contenidos respetando los derechos de autor. Consulta las siguientes recomendaciones antes de comenzar a trabajar.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797202038576-8fwpbc5bh","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Durante el proyecto utilizaremos diferentes herramientas digitales. Es importante aprender a proteger nuestros datos personales, respetar la privacidad de los demás, utilizar contraseñas seguras y compartir contenidos respetando los derechos de autor. Consulta las siguientes recomendaciones antes de comenzar a trabajar.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mxmfopck-fsuwwqgec</odePageId>
+      <odeBlockId>block-mxmfqlzr-1rjx6fdue</odeBlockId>
+      <blockName>Protege tus datos y crea con responsabilidad</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxmfopck-fsuwwqgec</odePageId>
+          <odeBlockId>block-mxmfqlzr-1rjx6fdue</odeBlockId>
+          <odeIdeviceId>idevice-1797202118870-pb0aqmycz</odeIdeviceId>
+          <odeIdeviceTypeName>external-website</odeIdeviceTypeName>
+          <htmlView><![CDATA[      <div id="iframeWebsiteIdevice">       <iframe src="https://canva.link/5hyqb7d43dxk3d7" size="4" width="600" height="800" style="width:100%;">      </iframe>      <div class="iframe-error-message" style="display:none;">No se puede mostrar un iframe en HTTP en una web HTTPS.</div>       </div>      ]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxmfrjs6-2jsw1c64s</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>4. Exploramos los recursos</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>4. Exploramos los recursos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>4. Exploramos los recursos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>4. Exploramos los recursos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxmfrjs6-2jsw1c64s</odePageId>
+      <odeBlockId>block-mxmfrwga-7bw09bb5t</odeBlockId>
+      <blockName>4. Exploramos los recursos</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxmfrjs6-2jsw1c64s</odePageId>
+          <odeBlockId>block-mxmfrwga-7bw09bb5t</odeBlockId>
+          <odeIdeviceId>idevice-1797202179082-ipp8h658x</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Antes de diseñar vuestro entrenamiento, necesitaréis consultar diferentes recursos digitales. En este espacio encontraréis herramientas, tutoriales, vídeos y ejemplos que os ayudarán a conocer los ejercicios, aprender a utilizar SmartWOD y desarrollar vuestro proyecto.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797202179082-ipp8h658x","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Antes de diseñar vuestro entrenamiento, necesitaréis consultar diferentes recursos digitales. En este espacio encontraréis herramientas, tutoriales, vídeos y ejemplos que os ayudarán a conocer los ejercicios, aprender a utilizar SmartWOD y desarrollar vuestro proyecto.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mxmfrjs6-2jsw1c64s</odePageId>
+      <odeBlockId>block-mxmfw247-w7aedp7gb</odeBlockId>
+      <blockName>Recursos para diseñar un entrenamiento - Padlet</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxmfrjs6-2jsw1c64s</odePageId>
+          <odeBlockId>block-mxmfw247-w7aedp7gb</odeBlockId>
+          <odeIdeviceId>idevice-1797202373046-ppbf04bso</odeIdeviceId>
+          <odeIdeviceTypeName>external-website</odeIdeviceTypeName>
+          <htmlView><![CDATA[      <div id="iframeWebsiteIdevice">       <iframe src="https://padlet.com/jtarjim2801/recursos-para-disenar-vuestro-proyecto-crear-un-entrenamient-s126cx7pnqbhli10831z " size="4" width="600" height="800" style="width:100%;">      </iframe>      <div class="iframe-error-message" style="display:none;">No se puede mostrar un iframe en HTTP en una web HTTPS.</div>       </div>      ]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxmg0y6n-nsroe0ybi</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>5. Desarrollo del proyecto: nuestras sesiones</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>5. Desarrollo del proyecto: nuestras sesiones</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>5. Desarrollo del proyecto: nuestras sesiones</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxmg0y6n-nsroe0ybi</odePageId>
+      <odeBlockId>block-mxmg10td-nhe4wwzv2</odeBlockId>
+      <blockName>5. Desarrollo del proyecto: nuestras sesiones</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxmg0y6n-nsroe0ybi</odePageId>
+          <odeBlockId>block-mxmg10td-nhe4wwzv2</odeBlockId>
+          <odeIdeviceId>idevice-1797202604641-8c6k3bzq3</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>El proyecto se desarrollará a lo largo de seis sesiones. En cada una realizaréis diferentes actividades que os permitirán avanzar progresivamente: conocer los formatos de entrenamiento, explorar SmartWOD, diseñar vuestro WOD, revisarlo y preparar su puesta en práctica.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797202604641-8c6k3bzq3","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>El proyecto se desarrollará a lo largo de seis sesiones. En cada una realizaréis diferentes actividades que os permitirán avanzar progresivamente: conocer los formatos de entrenamiento, explorar SmartWOD, diseñar vuestro WOD, revisarlo y preparar su puesta en práctica.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mxmg0y6n-nsroe0ybi</odePageId>
+      <odeBlockId>block-mxmg4hg5-82f4c19gp</odeBlockId>
+      <blockName>Organización Temporal</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxmg0y6n-nsroe0ybi</odePageId>
+          <odeBlockId>block-mxmg4hg5-82f4c19gp</odeBlockId>
+          <odeIdeviceId>idevice-1797202766164-kio0z7egi</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1797202766164-kio0z7egi" title="" href="{{context_path}}/content/resources/Organización Temporal Proyecto.png" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/Organización Temporal Proyecto.png" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797202766164-kio0z7egi","img_0":{"img":"{{context_path}}/content/resources/Organización Temporal Proyecto.png","thumbnail":"{{context_path}}/content/resources/Organización Temporal Proyecto.png","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxmg5y6p-4hyaeyuqj</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>6. Nuestro producto final: diseñamos un WOD</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>6. Nuestro producto final: diseñamos un WOD</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>6. Nuestro producto final: diseñamos un WOD</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxmg5y6p-4hyaeyuqj</odePageId>
+      <odeBlockId>block-mxmg61fv-7nbu0tfnz</odeBlockId>
+      <blockName>6. Nuestro producto final: diseñamos un WOD</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxmg5y6p-4hyaeyuqj</odePageId>
+          <odeBlockId>block-mxmg61fv-7nbu0tfnz</odeBlockId>
+          <odeIdeviceId>idevice-1797202838731-s5ppkwm1r</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Ha llegado el momento de poner en práctica lo aprendido. Por grupos, tendréis que diseñar vuestro propio entrenamiento, seleccionando los ejercicios, el formato, las repeticiones, los tiempos y los descansos. Finalmente, presentaréis y dirigiréis vuestra propuesta al resto de compañeros utilizando SmartWOD como herramienta de apoyo.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797202838731-s5ppkwm1r","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Ha llegado el momento de poner en práctica lo aprendido. Por grupos, tendréis que diseñar vuestro propio entrenamiento, seleccionando los ejercicios, el formato, las repeticiones, los tiempos y los descansos. Finalmente, presentaréis y dirigiréis vuestra propuesta al resto de compañeros utilizando SmartWOD como herramienta de apoyo.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mxmg5y6p-4hyaeyuqj</odePageId>
+      <odeBlockId>block-mxmh5f2k-irbsmlh7g</odeBlockId>
+      <blockName>¿Cuál será vuestro reto?</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxmg5y6p-4hyaeyuqj</odePageId>
+          <odeBlockId>block-mxmh5f2k-irbsmlh7g</odeBlockId>
+          <odeIdeviceId>idevice-1797204489356-kmqlxp52u</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Ha llegado el momento de convertiros en diseñadores de entrenamientos. Trabajaréis en pequeños grupos para crear vuestro propio WOD (Workout of the Day), utilizando los conocimientos adquiridos durante el proyecto y la aplicación SmartWOD.</p>
+<p><strong>¿Qué tenéis que hacer?</strong><br />Cada grupo deberá diseñar un entrenamiento que cumpla los siguientes requisitos:</p>
+<p>- Elegir un objetivo: decidir qué queréis trabajar con vuestro entrenamiento (fuerza, resistencia, acondicionamiento físico, etc.).</p>
+<p>- Seleccionar los ejercicios: escoger entre 4 y 6 ejercicios adecuados al objetivo y al nivel de vuestros compañeros.</p>
+<p>- Elegir el formato: organizar el entrenamiento utilizando uno de los formatos trabajados en clase (AMRAP, EMOM, FOR TIME o TABATA).</p>
+<p>- Configurar el entrenamiento: establecer el orden de los ejercicios, las repeticiones, los tiempos de trabajo, los descansos y el número de rondas cuando corresponda.</p>
+<p>- Utilizar SmartWOD: introducir y organizar vuestra propuesta en la aplicación para configurar el temporizador y facilitar su puesta en práctica.<br /></p>
+<p>- Revisar la seguridad: comprobar que los ejercicios se realizan correctamente y que el entrenamiento es adecuado, viable y adaptable a diferentes niveles.</p>
+<p><br /><strong>¿Qué debe incluir vuestra propuesta?</strong><br />Nombre del entrenamiento y objetivo.<br />Formato elegido y explicación de su funcionamiento.<br />Lista de ejercicios y orden de realización.<br />Repeticiones, tiempos de trabajo, descansos y rondas.<br />Explicación o demostración de los ejercicios.<br />Material necesario, si lo hubiera.<br />Posibles adaptaciones para facilitar o aumentar la dificultad.<br />Presentación y puesta en práctica</p>
+<p><br />Una vez terminado el diseño, cada grupo presentará su WOD al resto de la clase. Tendréis que explicar las decisiones tomadas, demostrar los ejercicios y dirigir el entrenamiento utilizando SmartWOD.</p>
+<p>El resto de compañeros participará realizando la propuesta, siguiendo las indicaciones del grupo responsable.</p>
+<p><em><strong>Recordad</strong></em>: no se trata de crear el entrenamiento más difícil ni de realizar el mayor número de repeticiones, sino de diseñar una propuesta coherente, segura, bien organizada y adaptada a quienes van a realizarla.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797204489356-kmqlxp52u","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Ha llegado el momento de convertiros en diseñadores de entrenamientos. Trabajaréis en pequeños grupos para crear vuestro propio WOD (Workout of the Day), utilizando los conocimientos adquiridos durante el proyecto y la aplicación SmartWOD.</p>\n<p><strong>¿Qué tenéis que hacer?</strong><br />Cada grupo deberá diseñar un entrenamiento que cumpla los siguientes requisitos:</p>\n<p>- Elegir un objetivo: decidir qué queréis trabajar con vuestro entrenamiento (fuerza, resistencia, acondicionamiento físico, etc.).</p>\n<p>- Seleccionar los ejercicios: escoger entre 4 y 6 ejercicios adecuados al objetivo y al nivel de vuestros compañeros.</p>\n<p>- Elegir el formato: organizar el entrenamiento utilizando uno de los formatos trabajados en clase (AMRAP, EMOM, FOR TIME o TABATA).</p>\n<p>- Configurar el entrenamiento: establecer el orden de los ejercicios, las repeticiones, los tiempos de trabajo, los descansos y el número de rondas cuando corresponda.</p>\n<p>- Utilizar SmartWOD: introducir y organizar vuestra propuesta en la aplicación para configurar el temporizador y facilitar su puesta en práctica.<br /></p>\n<p>- Revisar la seguridad: comprobar que los ejercicios se realizan correctamente y que el entrenamiento es adecuado, viable y adaptable a diferentes niveles.</p>\n<p><br /><strong>¿Qué debe incluir vuestra propuesta?</strong><br />Nombre del entrenamiento y objetivo.<br />Formato elegido y explicación de su funcionamiento.<br />Lista de ejercicios y orden de realización.<br />Repeticiones, tiempos de trabajo, descansos y rondas.<br />Explicación o demostración de los ejercicios.<br />Material necesario, si lo hubiera.<br />Posibles adaptaciones para facilitar o aumentar la dificultad.<br />Presentación y puesta en práctica</p>\n<p><br />Una vez terminado el diseño, cada grupo presentará su WOD al resto de la clase. Tendréis que explicar las decisiones tomadas, demostrar los ejercicios y dirigir el entrenamiento utilizando SmartWOD.</p>\n<p>El resto de compañeros participará realizando la propuesta, siguiendo las indicaciones del grupo responsable.</p>\n<p><em><strong>Recordad</strong></em>: no se trata de crear el entrenamiento más difícil ni de realizar el mayor número de repeticiones, sino de diseñar una propuesta coherente, segura, bien organizada y adaptada a quienes van a realizarla.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mxmg5y6p-4hyaeyuqj</odePageId>
+      <odeBlockId>block-mxmgaeks-m7yjlcnfb</odeBlockId>
+      <blockName>Herramienta SmartWOD</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxmg5y6p-4hyaeyuqj</odePageId>
+          <odeBlockId>block-mxmgaeks-m7yjlcnfb</odeBlockId>
+          <odeIdeviceId>idevice-1797203042379-8i6htzb1t</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Para el desarrollo de mi proyecto «Diseña tu propio entrenamiento: del ejercicio al WOD», dirigido al alumnado de 3.º de ESO en la materia de Educación Física, propongo utilizar la aplicación SmartWOD Workout Generator.</p>
+<p>El objetivo es que el alumnado aprenda a diseñar y organizar sus propios entrenamientos de fuerza y acondicionamiento físico, aplicando los contenidos trabajados en clase. Para ello, utilizará la aplicación para seleccionar y organizar ejercicios, estructurar los entrenamientos y configurar diferentes formatos, como AMRAP, EMOM, FOR TIME o TABATA.</p>
+<p>Considero que esta herramienta es adecuada por varios motivos:</p>
+<p>Objetivo de aprendizaje: permite trasladar los conocimientos teóricos sobre planificación del entrenamiento a una propuesta práctica, en la que el alumnado debe tomar decisiones sobre los ejercicios, los tiempos de trabajo y descanso, las rondas y la estructura del entrenamiento.</p>
+<p><br />Edad y competencia digital: su funcionamiento es bastante intuitivo y visual, por lo que resulta apropiado para alumnado de 3.º de ESO. Además, permite trabajar la competencia digital mediante la utilización de una aplicación específica para crear contenidos relacionados con la actividad física.</p>
+<p><br />Contexto educativo: el proyecto se desarrollará mediante pequeños grupos de trabajo, por lo que no será necesario disponer de un dispositivo individual para cada alumno. Se podrá trabajar con un dispositivo por grupo, utilizando los recursos disponibles en el centro y respetando sus normas de uso.</p>
+<p><br />Versatilidad: permite crear entrenamientos personalizados y adaptarlos al material disponible y al nivel de condición física de los participantes. También facilita su puesta en práctica mediante el temporizador integrado.<br />Como producto final, cada grupo tendrá que diseñar un entrenamiento propio, justificar la elección de los ejercicios y la estructura utilizada y presentarlo al resto de la clase para que sus compañeros puedan realizarlo.</p>
+<p>He elegido esta herramienta porque permite conectar directamente el aprendizaje de los contenidos de Educación Física con una aplicación digital que el alumnado puede conocer y utilizar también fuera del ámbito escolar, favoreciendo su autonomía y la adquisición de hábitos de actividad física saludables.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797203042379-8i6htzb1t","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Para el desarrollo de mi proyecto «Diseña tu propio entrenamiento: del ejercicio al WOD», dirigido al alumnado de 3.º de ESO en la materia de Educación Física, propongo utilizar la aplicación SmartWOD Workout Generator.</p>\n<p>El objetivo es que el alumnado aprenda a diseñar y organizar sus propios entrenamientos de fuerza y acondicionamiento físico, aplicando los contenidos trabajados en clase. Para ello, utilizará la aplicación para seleccionar y organizar ejercicios, estructurar los entrenamientos y configurar diferentes formatos, como AMRAP, EMOM, FOR TIME o TABATA.</p>\n<p>Considero que esta herramienta es adecuada por varios motivos:</p>\n<p>Objetivo de aprendizaje: permite trasladar los conocimientos teóricos sobre planificación del entrenamiento a una propuesta práctica, en la que el alumnado debe tomar decisiones sobre los ejercicios, los tiempos de trabajo y descanso, las rondas y la estructura del entrenamiento.</p>\n<p><br />Edad y competencia digital: su funcionamiento es bastante intuitivo y visual, por lo que resulta apropiado para alumnado de 3.º de ESO. Además, permite trabajar la competencia digital mediante la utilización de una aplicación específica para crear contenidos relacionados con la actividad física.</p>\n<p><br />Contexto educativo: el proyecto se desarrollará mediante pequeños grupos de trabajo, por lo que no será necesario disponer de un dispositivo individual para cada alumno. Se podrá trabajar con un dispositivo por grupo, utilizando los recursos disponibles en el centro y respetando sus normas de uso.</p>\n<p><br />Versatilidad: permite crear entrenamientos personalizados y adaptarlos al material disponible y al nivel de condición física de los participantes. También facilita su puesta en práctica mediante el temporizador integrado.<br />Como producto final, cada grupo tendrá que diseñar un entrenamiento propio, justificar la elección de los ejercicios y la estructura utilizada y presentarlo al resto de la clase para que sus compañeros puedan realizarlo.</p>\n<p>He elegido esta herramienta porque permite conectar directamente el aprendizaje de los contenidos de Educación Física con una aplicación digital que el alumnado puede conocer y utilizar también fuera del ámbito escolar, favoreciendo su autonomía y la adquisición de hábitos de actividad física saludables.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxmgcu4y-8npeeffpf</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>7. ¿Cómo evaluaremos nuestro trabajo?</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>7. ¿Cómo evaluaremos nuestro trabajo?</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>7. ¿Cómo evaluaremos nuestro trabajo?</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxmgcu4y-8npeeffpf</odePageId>
+      <odeBlockId>block-mxmgczg0-at9ohwwxy</odeBlockId>
+      <blockName>7. ¿Cómo evaluaremos nuestro trabajo?</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxmgcu4y-8npeeffpf</odePageId>
+          <odeBlockId>block-mxmgczg0-at9ohwwxy</odeBlockId>
+          <odeIdeviceId>idevice-1797203162735-th10uel8g</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Durante el proyecto se valorará tanto el proceso de elaboración como el resultado final. Utilizaremos diferentes instrumentos de evaluación, como rúbricas, listas de control y escalas de observación. También realizaréis actividades de autoevaluación y coevaluación para identificar vuestros logros y aspectos que podéis mejorar.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797203162735-th10uel8g","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Durante el proyecto se valorará tanto el proceso de elaboración como el resultado final. Utilizaremos diferentes instrumentos de evaluación, como rúbricas, listas de control y escalas de observación. También realizaréis actividades de autoevaluación y coevaluación para identificar vuestros logros y aspectos que podéis mejorar.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mxmgcu4y-8npeeffpf</odePageId>
+      <odeBlockId>block-mxmgestr-hyncimyno</odeBlockId>
+      <blockName>Criterios de evaluación</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxmgcu4y-8npeeffpf</odePageId>
+          <odeBlockId>block-mxmgestr-hyncimyno</odeBlockId>
+          <odeIdeviceId>idevice-1797203247470-f4lhym1z5</odeIdeviceId>
+          <odeIdeviceTypeName>external-website</odeIdeviceTypeName>
+          <htmlView><![CDATA[      <div id="iframeWebsiteIdevice">       <iframe src="https://docs.google.com/document/d/1Sh-lWgBHu6lt_h2TFH4gfO_ltH8l6rpYcncjImRJIF8/edit?usp=sharing" size="4" width="600" height="800" style="width:100%;">      </iframe>      <div class="iframe-error-message" style="display:none;">No se puede mostrar un iframe en HTTP en una web HTTPS.</div>       </div>      ]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mxmgcu4y-8npeeffpf</odePageId>
+      <odeBlockId>block-mxmgi2c3-rjq55te7a</odeBlockId>
+      <blockName>Instrumentos de evaluación</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxmgcu4y-8npeeffpf</odePageId>
+          <odeBlockId>block-mxmgi2c3-rjq55te7a</odeBlockId>
+          <odeIdeviceId>idevice-1797203399762-cnj6eji6t</odeIdeviceId>
+          <odeIdeviceTypeName>external-website</odeIdeviceTypeName>
+          <htmlView><![CDATA[      <div id="iframeWebsiteIdevice">       <iframe src="https://docs.google.com/document/d/1gBNXf1qPKI5SFdF0pKbbaw0Nx7ixCe42/edit?usp=sharing&ouid=117908017346492038884&rtpof=true&sd=true" size="4" width="600" height="800" style="width:100%;">      </iframe>      <div class="iframe-error-message" style="display:none;">No se puede mostrar un iframe en HTTP en una web HTTPS.</div>       </div>      ]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxmgip6k-ur74nkm1t</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>8. Guía didáctica</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>8. Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>8. Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxmgip6k-ur74nkm1t</odePageId>
+      <odeBlockId>block-mxmgir92-okd2rmf6k</odeBlockId>
+      <blockName>8. Guía didáctica</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxmgip6k-ur74nkm1t</odePageId>
+          <odeBlockId>block-mxmgir92-okd2rmf6k</odeBlockId>
+          <odeIdeviceId>idevice-1797203432054-iz6ew5apm</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En este apartado se recoge la organización didáctica del proyecto, incluyendo las actividades previstas y su relación con los criterios de evaluación de Educación Física.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797203432054-iz6ew5apm","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En este apartado se recoge la organización didáctica del proyecto, incluyendo las actividades previstas y su relación con los criterios de evaluación de Educación Física.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mxmgip6k-ur74nkm1t</odePageId>
+      <odeBlockId>block-mxmgp661-ikjl26xo7</odeBlockId>
+      <blockName>Criterios de evaluación</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxmgip6k-ur74nkm1t</odePageId>
+          <odeBlockId>block-mxmgp661-ikjl26xo7</odeBlockId>
+          <odeIdeviceId>idevice-1797203731320-wjdfb13xn</odeIdeviceId>
+          <odeIdeviceTypeName>external-website</odeIdeviceTypeName>
+          <htmlView><![CDATA[      <div id="iframeWebsiteIdevice">       <iframe src="https://docs.google.com/document/d/1Sh-lWgBHu6lt_h2TFH4gfO_ltH8l6rpYcncjImRJIF8/edit?tab=t.0#heading=h.v3kpl8zcktok" size="4" width="600" height="800" style="width:100%;">      </iframe>      <div class="iframe-error-message" style="display:none;">No se puede mostrar un iframe en HTTP en una web HTTPS.</div>       </div>      ]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxmgqope-2te9fxks6</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>9. Recursos para el profesorado</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>9. Recursos para el profesorado</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>9. Recursos para el profesorado</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxmgqope-2te9fxks6</odePageId>
+      <odeBlockId>block-mxmgqrcq-t67aqvafz</odeBlockId>
+      <blockName>9. Recursos para el profesorado</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxmgqope-2te9fxks6</odePageId>
+          <odeBlockId>block-mxmgqrcq-t67aqvafz</odeBlockId>
+          <odeIdeviceId>idevice-1797203805433-c103s7yr7</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Este espacio reúne diferentes herramientas digitales y recursos educativos que pueden resultar útiles para organizar las sesiones, preparar actividades, gestionar el aula y desarrollar propuestas de aprendizaje mediante tecnologías digitales.</p>
+<p></p>
+<p><a href="https://www.symbaloo.com/home/mix/13eOhRUUSi" title="">https://www.symbaloo.com/home/mix/13eOhRUUSi</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797203805433-c103s7yr7","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Este espacio reúne diferentes herramientas digitales y recursos educativos que pueden resultar útiles para organizar las sesiones, preparar actividades, gestionar el aula y desarrollar propuestas de aprendizaje mediante tecnologías digitales.</p>\n<p></p>\n<p><a href=\"https://www.symbaloo.com/home/mix/13eOhRUUSi\" title=\"\">https://www.symbaloo.com/home/mix/13eOhRUUSi</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxmgvgze-de0929b1g</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>10. Créditos y descarga</pageName>
+  <odeNavStructureOrder>9</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>10. Créditos y descarga</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>10. Créditos y descarga</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxmgvgze-de0929b1g</odePageId>
+      <odeBlockId>block-mxmgvxpl-8rmhlid5t</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxmgvgze-de0929b1g</odePageId>
+          <odeBlockId>block-mxmgvxpl-8rmhlid5t</odeBlockId>
+          <odeIdeviceId>idevice-1797204046953-42w0190h2</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Autoría: José Antonio Tarifa Jiménez.</p>
+<p>Descripción: Recurso educativo digital elaborado para el proyecto «Diseña tu propio entrenamiento: del ejercicio al WOD», dirigido al alumnado de 3.º de ESO en Educación Física.</p>
+<p>Licencia: Creative Commons Reconocimiento-CompartirIgual 4.0 Internacional (CC BY-SA 4.0).</p>
+<p>Aquí puedes consultar los créditos del recurso y descargar el archivo editable de eXeLearning.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797204046953-42w0190h2","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Autoría: José Antonio Tarifa Jiménez.</p>\n<p>Descripción: Recurso educativo digital elaborado para el proyecto «Diseña tu propio entrenamiento: del ejercicio al WOD», dirigido al alumnado de 3.º de ESO en Educación Física.</p>\n<p>Licencia: Creative Commons Reconocimiento-CompartirIgual 4.0 Internacional (CC BY-SA 4.0).</p>\n<p>Aquí puedes consultar los créditos del recurso y descargar el archivo editable de eXeLearning.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mxmgvgze-de0929b1g</odePageId>
+      <odeBlockId>block-mxmgwsmc-coyuimbgd</odeBlockId>
+      <blockName>Archivos adjuntos</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxmgvgze-de0929b1g</odePageId>
+          <odeBlockId>block-mxmgwsmc-coyuimbgd</odeBlockId>
+          <odeIdeviceId>idevice-1797204087011-udbok499b</odeIdeviceId>
+          <odeIdeviceTypeName>file-attachment</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- File attachment iDevice template start -->
+<div class="exe-file-attachment-template">
+  <!-- iDevice content start -->
+  <div class="fileAttachment-IDevice"><ul class="fileAttachment-list"><li class="fileAttachment-item fileAttachment-item--archive"><a class="fileAttachment-link" href="{{context_path}}/content/resources/Disena-tu-propio-entrenamiento-.elpx" download="Disena-tu-propio-entrenamiento-.elpx">
+                <span class="fileAttachment-icon fileAttachment-icon--archive" aria-hidden="true"><svg class="fileAttachment-glyph" viewBox="0 0 40 48" width="40" height="48" focusable="false" aria-hidden="true"><path class="fileAttachment-glyph-page" d="M4 2h22l10 10v34a0 0 0 0 1 0 0H4a0 0 0 0 1 0 0V2z"/><path class="fileAttachment-glyph-fold" d="M26 2l10 10H26z"/><text class="fileAttachment-glyph-label" x="20" y="34" text-anchor="middle">ELPX</text></svg></span>
+                <span class="fileAttachment-text">
+                    <span class="exe-sr-only">Descargar </span><span class="fileAttachment-title">Disena-tu-propio-entrenamiento-.elpx</span>
+                    <span class="fileAttachment-meta">3.9 MB</span>
+                </span>
+            </a></li></ul></div>
+  <!-- iDevice content end -->
+</div>
+<!-- File attachment iDevice template end -->
+]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797204087011-udbok499b","intro":"","showDescriptions":true,"attachments":[{"url":"{{context_path}}/content/resources/Disena-tu-propio-entrenamiento-.elpx","filename":"Disena-tu-propio-entrenamiento-.elpx","mimeType":"application/zip","size":4037687,"title":"","description":""}]}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
